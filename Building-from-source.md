@@ -25,6 +25,7 @@ release, run that workflow from the Actions tab with a version such as `v1.8`, o
 | `src/settings.h` | Persistent settings shared by the tools |
 | `preview/preview.cpp` | Renders the main menu on a PC with the same drawing code (needs SDL2) |
 | `release/` | Ready-to-install firmware image |
+| `web/index.html` | The browser interface for web mode; `tools/embed_web.py` packs it into `src/web_page.h` |
 | `tools/build_wiki.py` | Builds the [wiki](https://github.com/RIAL0/SensorLab/wiki) pages from this README |
 
 To add a tool: write `void appMyTool()` in a new `src/app_*.cpp`, declare it in `src/apps.h`, add a

@@ -1,6 +1,6 @@
 # I2C Scan
 
-Tool 14 of 16 in the main menu.
+Tool 14 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/i2c-scan.jpg" width="360" alt="I2C Scan">
 

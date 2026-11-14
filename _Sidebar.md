@@ -15,13 +15,14 @@
 - [[IMU Motion|IMU-Motion]]
 - [[File Manager|File-Manager]]
 - [[Text Editor|Text-Editor]]
-- [[IR + LED|IR-and-LED]]
+- [[IR Sender|IR-Sender]]
 - [[Battery|Battery]]
 - [[Chip Info|Chip-Info]]
 - [[GPIO Pins|GPIO-Pins]]
 - [[I2C Scan|I2C-Scan]]
 - [[Keys + Speaker|Keys-and-Speaker]]
 - [[Screen|Screen]]
+- [[Settings|Settings]]
 
 **Reference**
 - [[SD card files|Files-on-the-SD-card]]

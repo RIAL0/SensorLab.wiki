@@ -1,6 +1,6 @@
 # File Manager
 
-Tool 8 of 16 in the main menu.
+Tool 8 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/file-manager.jpg" width="360" alt="File Manager">
 

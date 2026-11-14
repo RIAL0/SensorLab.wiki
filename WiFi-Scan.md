@@ -1,6 +1,6 @@
 # WiFi Scan
 
-Tool 1 of 16 in the main menu.
+Tool 1 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/wifi-scan.jpg" width="360" alt="WiFi Scan"> <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/wifi-channels.jpg" width="360" alt="WiFi Scan">
 

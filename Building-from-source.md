@@ -22,6 +22,7 @@ release, run that workflow from the Actions tab with a version such as `v1.8`, o
 | `src/menu_draw.h` | Menu items, order and icons |
 | `src/ui.h`, `src/ui.cpp` | Shared screen, keyboard, dialog and SD card helpers |
 | `src/app_*.cpp` | One file per tool or group of tools (`app_net.cpp` is the WiFi join feature) |
+| `src/settings.h` | Persistent settings shared by the tools |
 | `preview/preview.cpp` | Renders the main menu on a PC with the same drawing code (needs SDL2) |
 | `release/` | Ready-to-install firmware image |
 | `tools/build_wiki.py` | Builds the [wiki](https://github.com/RIAL0/SensorLab/wiki) pages from this README |

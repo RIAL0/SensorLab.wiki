@@ -6,7 +6,7 @@
 |---|---|
 | Board | M5Stack **Cardputer ADV** (StampS3A, ESP32-S3, 8 MB flash) |
 | Display | 1.14" ST7789V2, 240 x 135 |
-| Used by SensorLab | WiFi 2.4 GHz, Bluetooth LE, ES8311 audio codec (mic + speaker), BMI270 IMU, TCA8418 keyboard, IR LED, RGB LED, microSD, battery voltage |
+| Used by SensorLab | WiFi 2.4 GHz, Bluetooth LE, ES8311 audio codec (mic + speaker), BMI270 IMU, TCA8418 keyboard, IR LED, microSD, battery voltage |
 | microSD | Optional, FAT32. Needed for recording, logging, the File Manager, the Text Editor and the Sound Player |
 
 SensorLab is written for the **ADV**. On the original Cardputer it starts and warns that the ADV

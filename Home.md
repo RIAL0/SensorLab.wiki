@@ -6,7 +6,7 @@ SensorLab turns the Cardputer ADV into a pocket instrument: it shows what the ra
 the sensors measure, and what the board itself is made of. It is a single firmware image that
 installs from the SD card with [M5Launcher](https://github.com/bmorcelli/Launcher).
 
-<img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/menu-16-tools.png" width="720" alt="SensorLab main menu">
+<img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/menu-17-tools-v2.png" width="720" alt="SensorLab main menu">
 
 ## Start here
 
@@ -28,13 +28,14 @@ installs from the SD card with [M5Launcher](https://github.com/bmorcelli/Launche
 | 7 | [IMU Motion](https://github.com/RIAL0/SensorLab/wiki/IMU-Motion) | Live accelerometer and gyroscope data from the BMI270 in three views. |
 | 8 | [File Manager](https://github.com/RIAL0/SensorLab/wiki/File-Manager) | A file manager for the microSD card. |
 | 9 | [Text Editor](https://github.com/RIAL0/SensorLab/wiki/Text-Editor) | Views and edits plain-text files (`.txt`, `.md`, `.csv`, `.json`, `.conf` and similar) up to 48 KB, with light colouring for Markdown headings, lists and quotes. |
-| 10 | [IR + LED](https://github.com/RIAL0/SensorLab/wiki/IR-and-LED) | Sends a test infrared frame and cycles the RGB LED. |
+| 10 | [IR Sender](https://github.com/RIAL0/SensorLab/wiki/IR-Sender) | Sends test infrared frames in common remote-control formats. |
 | 11 | [Battery](https://github.com/RIAL0/SensorLab/wiki/Battery) | Cell voltage, percentage, a charging / on battery / full indicator, minimum and maximum, the trend in mV per minute, an estimate of time left, and a 16-minute graph. |
 | 12 | [Chip Info](https://github.com/RIAL0/SensorLab/wiki/Chip-Info) | A scrollable report on the ESP32-S3. |
 | 13 | [GPIO Pins](https://github.com/RIAL0/SensorLab/wiki/GPIO-Pins) | Every ESP32-S3 pin with its job on the Cardputer ADV, whether it is brought out to a connector, and its live state. |
 | 14 | [I2C Scan](https://github.com/RIAL0/SensorLab/wiki/I2C-Scan) | Scans the internal I2C bus and the Grove port every 3 seconds and names what answers. |
 | 15 | [Keys + Speaker](https://github.com/RIAL0/SensorLab/wiki/Keys-and-Speaker) | Shows the key matrix live, the modifier keys, HID codes and matrix coordinates, and plays a tone for every key. |
 | 16 | [Screen](https://github.com/RIAL0/SensorLab/wiki/Screen) | Panel information and test patterns. |
+| 17 | [Settings](https://github.com/RIAL0/SensorLab/wiki/Settings) | Preferences that are remembered across restarts, plus housekeeping actions. |
 
 ## Reference
 

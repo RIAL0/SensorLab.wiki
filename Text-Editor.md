@@ -1,6 +1,6 @@
 # Text Editor
 
-Tool 9 of 16 in the main menu.
+Tool 9 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/text-editor.jpg" width="360" alt="Text Editor">
 
@@ -25,4 +25,4 @@ Because `;` `.` `,` `/` have to type as ordinary characters here, cursor keys ne
 Long lines scroll sideways. Files over 48 KB open read-only and show the first part.
 
 ---
-[[< File Manager|File-Manager]] &nbsp;|&nbsp; [[All tools|Home#tools]] &nbsp;|&nbsp; [[IR + LED >|IR-and-LED]]
+[[< File Manager|File-Manager]] &nbsp;|&nbsp; [[All tools|Home#tools]] &nbsp;|&nbsp; [[IR Sender >|IR-Sender]]

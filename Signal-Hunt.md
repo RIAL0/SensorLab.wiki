@@ -1,6 +1,6 @@
 # Signal Hunt
 
-Tool 4 of 16 in the main menu.
+Tool 4 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/signal-hunt.jpg" width="360" alt="Signal Hunt">
 

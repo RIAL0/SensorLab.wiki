@@ -1,6 +1,6 @@
 # Mic Spectrum
 
-Tool 5 of 16 in the main menu.
+Tool 5 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/mic-spectrum.jpg" width="360" alt="Mic Spectrum"> <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/mic-spectrogram.jpg" width="360" alt="Mic Spectrum">
 

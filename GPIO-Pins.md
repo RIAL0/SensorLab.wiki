@@ -1,6 +1,6 @@
 # GPIO Pins
 
-Tool 13 of 16 in the main menu.
+Tool 13 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/gpio-pins.jpg" width="360" alt="GPIO Pins">
 

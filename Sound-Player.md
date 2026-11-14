@@ -1,6 +1,6 @@
 # Sound Player
 
-Tool 6 of 16 in the main menu.
+Tool 6 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/sound-player.jpg" width="360" alt="Sound Player">
 

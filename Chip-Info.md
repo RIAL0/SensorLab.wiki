@@ -1,6 +1,6 @@
 # Chip Info
 
-Tool 12 of 16 in the main menu.
+Tool 12 of 17 in the main menu.
 
 <img src="https://raw.githubusercontent.com/RIAL0/SensorLab/main/docs/screens/chip-info.jpg" width="360" alt="Chip Info">
 
